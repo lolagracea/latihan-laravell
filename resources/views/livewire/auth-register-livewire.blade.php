@@ -1,3 +1,4 @@
+
 <form wire:submit.prevent="register">
     <div class="card mx-auto" style="max-width: 360px;">
         <div class="card-body">
